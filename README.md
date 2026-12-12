@@ -11,7 +11,7 @@
 
 - Em 2025, eu me formei em Ciência de Dados pela FIAP.
 
-- Realizo projetos pessoais na área de dados e IA/ML.
+- Atualmente, direciono minha atuação para Ciência de Dados, Inteligência Artificial e desenvolvimento de produtos digitais. Desenvolvo projetos próprios e sou fundadora da VIVAREXP, iniciativa voltada à criação de soluções digitais e produtos SaaS para o mercado odontológico.
 
 - Possuo experiência em Excel, SQL, Python e Machine Learning.
 
